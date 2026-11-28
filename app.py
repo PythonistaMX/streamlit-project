@@ -21,7 +21,7 @@ st.title("📊 Dashboard de Ventas")
 st.markdown(
     """
 Aplicación de ejemplo que ilustra el notebook **N39 — Introducción a Streamlit** del
-curso **py311**.
+curso **py301**.
 
 Demuestra los conceptos clave:
 - Carga y procesamiento con **Polars** (rápido, sin conversión innecesaria)

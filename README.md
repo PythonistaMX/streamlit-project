@@ -1,7 +1,7 @@
-# Dashboard de Ventas — py311 / N39
+# Dashboard de Ventas — py301 / N39
 
 Aplicación de ejemplo que ilustra el notebook **N39 — Introducción a Streamlit**
-del curso [py311](https://github.com/josechval/py311).
+del curso [py301](https://github.com/PythonistaMX/py301).
 
 ## Estructura del proyecto
 
